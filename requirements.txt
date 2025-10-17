@@ -1,0 +1,10 @@
+# Core libraries
+pandas
+numpy
+matplotlib
+
+# For loading environment variables securely
+python-dotenv
+
+# For OpenAI API usage (LLM feedback section)
+openai
